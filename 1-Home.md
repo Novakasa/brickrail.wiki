@@ -2,7 +2,7 @@
 
 The brickrail project enables you to automate your LEGO Train project. It aims to be as easy to setup as possible while allowing a lot of complexity in your train layout. Except for a BLE-capable PC you don't need any non-LEGO hardware to automate your trains!
 
-The brickrail project spans a GUI Software running on your PC as well as micropython programs running on your Trains as well as stationary LEGO hubs that control your switches (and in the future railway crossings and signals). This is possible due to the pybricks firmware running on the LEGO hubs, unlocking a lot of processing and communication capabilities of these devices.
+The brickrail project spans a GUI Software running on your PC as well as micropython programs running on your Trains and stationary LEGO hubs. This is possible due to the pybricks firmware running on the LEGO hubs, unlocking a lot of processing and communication capabilities of these devices.
 
 The Brickrail GUI is developed in the Godot game engine. The automation principles and track geometry are inspired by the model train automation software Rocrail.
 

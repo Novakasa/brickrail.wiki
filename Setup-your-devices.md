@@ -1,0 +1,1 @@
+This page will describe how to install the correct firmware on your LEGO Hubs and how to use motors and sensors with the hubs.

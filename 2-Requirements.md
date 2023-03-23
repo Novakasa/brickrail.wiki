@@ -11,7 +11,8 @@ This page describes what components you will need to automate your LEGO train la
 Brickrail uses only official LEGO hubs and motors for layout operation and communication. This is great because most users that want to automate their LEGO Trains might already have a lot of these devices. The only caveat is that for operation with brickrail, the LEGO hubs need the pybricks firmware. Pybricks is a open source project that enables your LEGO hubs to run complicated and efficient micropython programs. This enables the layout operation in brickrail as well. pybricks is very easy to install and it is even easier to go back to the official firmware. The way to install this firmware is described in a later section. Visit the pybricks website to see the other possibilities enabled by the firmware.
 
 ## Trains
-To automate LEGO trains, you have to have at least one Train running a LEGO PoweredUp City Hub and a PoweredUp compatible LEGO Motor. The train also needs a Lego Color & Distance Sensor pointed down at the track. Most current LEGO City Train sets come with the hub and a motoer, but the sensor needs to be sourced seperately. You can get one at the LEGO Shop or at bricklink.
+To automate LEGO trains, you have to have at least one Train running a LEGO PoweredUp City Hub and a PoweredUp compatible LEGO Motor. The train also needs a Lego Color & Distance Sensor pointed down at the track. Most current LEGO City Train sets come with the hub and a motor, but the sensor needs to be sourced separately. You can get one at the LEGO Shop or at bricklink.
+
 In summary, per train you need:
 - 1 Lego bluetooth hub compatible with pybricks (Lego City PoweredUp hub recommended)
 - 1 PoweredUp Motor capable of running the train (Lego PoweredUp Train Motor recommended)
@@ -21,7 +22,7 @@ In summary, per train you need:
 
 ### Block markers
 
-The Layout will be automated using "blocks" which are sections of the track marked using colors on the track at each end. The train will only be able to stop in these blocks. To detect them reliably, the colors need to have a high chroma-value. I recommend regular Blue or Red LEGO 2x8 plates mounted centered on a straight LEGO Track. You will need at least two of them per block.
+The Layout will be automated using "blocks" which are sections of the track marked using colors on the track at each end. The train will only be able to stop in these blocks. To detect them reliably, the colors need to have a high chroma value. This means bright and very saturated colors work best. I recommend regular Blue or Red LEGO 2x8 plates mounted centered on a straight LEGO Track. You will need at least two of them per block.
 
 ### Layout Controllers and switch motors
 

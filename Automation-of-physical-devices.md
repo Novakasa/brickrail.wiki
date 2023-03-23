@@ -1,0 +1,1 @@
+This page describes how to setup and run your LEGO devices with a virtual layout that you have created before.

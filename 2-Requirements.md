@@ -7,6 +7,8 @@ This page describes what components you will need to automate your LEGO train la
 
 # Supported LEGO devices
 
+Brickrail uses only official LEGO hubs and motors for layout operation and communication. This is great because most users that want to automate their LEGO Trains might already have a lot of these devices. The only caveat is that for operation with brickrail, the LEGO hubs need the pybricks firmware. Pybricks is a open source project that enables your LEGO hubs to run complicated and efficient micropython programs. This enables the layout operation in brickrail as well. pybricks is very easy to install and it is even easier to go back to the official firmware. The way to install this firmware is described in a later section. Visit the pybricks website to see the other possibilities enabled by the firmware.
+
 ## Trains
 To automate LEGO trains, you have to have at least one Train running a LEGO PoweredUp City Hub and a PoweredUp compatible LEGO Motor. The train also needs a Lego Color & Distance Sensor pointed down at the track. Most current LEGO City Train sets come with the hub and a motoer, but the sensor needs to be sourced seperately. You can get one at the LEGO Shop or at bricklink.
 In summary, per train you need:

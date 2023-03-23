@@ -3,7 +3,7 @@ This page describes what components you will need to automate your LEGO train la
 # PC requirements
 
 - To run the software you will need a PC/Laptop running Windows or Linux. As of now, it has only been tested on Windows 10 and Ubuntu.
-- To automate your LEGO devices the PC needs to have Bluetooth Low Energy capabilities. Most mobile devices come with BLE capabilities. On a desktop PC you can use a modern Bluetooth USB dongle to enable the capability.
+- To automate your LEGO devices the PC needs to have Bluetooth Low Energy (BLE) capabilities. Most mobile devices come with BLE capabilities. On a desktop PC you can use a modern Bluetooth USB dongle to enable the capability.
 
 # Supported LEGO devices
 

@@ -11,6 +11,6 @@ Once you want to control your layout, you can install the pybricks firmware on y
 
 ## Other LEGO Train automation projects
 ### Matzobricks
-This website is a large knowledgebase and collection of software for microcrontrollers to enable automation on a large scale. It is very cromprehensive with a large amount of documentation, but you need to source a lot of 3rd party hardware and be willing to tinker with electronics as well as programming/configuring microcontrollers to start automating your layout.
+This website is a large knowledgebase and collection of software for microcrontrollers to enable automation on a large scale using the model train automation software Rocrail. It is very comprehensive with a large amount of documentation and videos, but you need to source a lot of 3rd party hardware and be willing to tinker with electronics as well as programming/configuring microcontrollers to start automating your layout.
 ### Brick Automation Project
 On the other side of the spectrum, this project aims to enable some amount of automation using only official LEGO Hardware as well as official LEGO firmware. It does not feature a virtual layout and limits you to simple pre-programmed behavior of your trains and switches. It is not actively maintained anymore.

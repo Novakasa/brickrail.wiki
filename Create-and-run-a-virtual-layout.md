@@ -1,0 +1,1 @@
+This page describes how to create a layout in brickrail and how to make truns run on them. Connecting physical devices to the virtual layout will be described in a later section.

@@ -1,1 +1,28 @@
-This page describes what components you will need to automate your LEGO train layout
+This page describes what components you will need to automate your LEGO train layout.
+
+## PC requirements
+
+- To run the software you will need a PC/Laptop running Windows or Linux. As of now, it has only been tested on Windows 10 and Ubuntu.
+- To automate your LEGO devices the PC needs to have Bluetooth Low Energy capabilities. Most mobile devices come with BLE capabilities. On a desktop PC you can use a modern Bluetooth USB dongle to enable the capability.
+
+# Supported LEGO devices
+
+## Trains
+To automate LEGO trains, you have to have at least one Train running a LEGO PoweredUp City Hub and a PoweredUp compatible LEGO Motor. The train also needs a Lego Color & Distance Sensor pointed down at the track. Most current LEGO City Train sets come with the hub and a motoer, but the sensor needs to be sourced seperately. You can get one at the LEGO Shop or at bricklink.
+In summary, per train you need:
+- 1 Lego bluetooth hub compatible with pybricks (Lego City PoweredUp hub recommended)
+- 1 PoweredUp Motor capable of running the train (Lego PoweredUp Train Motor recommended)
+- 1 Boost Color & Distance Sensor
+
+## Layout
+
+### Block markers
+
+The Layout will be automated using "blocks" which are sections of the track marked using colors on the track at each end. The train will only be able to stop in these blocks. To detect them reliably, the colors need to have a high chroma-value. I recommend regular Blue or Red LEGO 2x8 plates mounted centered on a straight LEGO Track. You will need at least two of them per block.
+
+### Layout Controllers and switch motors
+
+If you want to run a more complicated layout than a simple loop, you'll need to incorporate switches. For automation, at least some of these switches need to be motorized. For that, brickrail uses a "Layout controller" hub that can be any pybricks-compatible LEGO Bluetooth hub. Lego Technic "Control+" hubs are recommended because they are price-efficient. You can get them quite cheap at Bricklink.
+Every motorized switch is operated using one LEGO Motor.
+
+How many layout hubs you will need depends on how many switches need to be automated and the distance between them. If the switches are far apart you will need either a 3rd party extension cable or you need to operate two layout controller hubs for the two switches.

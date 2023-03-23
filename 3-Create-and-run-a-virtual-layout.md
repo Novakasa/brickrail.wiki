@@ -11,6 +11,14 @@ To create your layout, make sure that you are in "edit" mode.
 ## Drawing track
 You first start to create your layout by creating some track. In "edit" mode, right click and hold, then dragging the mouse over some cells will draw connected track. What tracks are drawn depends on which cells you move your mouse over. If you right click and hold over existing track, you will connect your new track to this track, which automatically creates switches.
 
+You can also cross existing track using new tracks. Note that as long as one train reserves its track running over this crossing, no other trains will be able to run through the crossing. If you have bridges or tunnels in your layout, you may want to use different layers.
+
+## Layers
+
+At the lower right panel, you can add a new layer to your layout. This feature is intended to be used with multi-layered layouts. This can also help with modeling bridges or tunnels in the layout.
+
+To connect track between layers, you will need to create a "portal". A portal can connect any two loose track ends with each other. To create a portal, left click on a loose track-end you want to connect, then clock the "add portal" button in the inspector panel to the right. Then, click on another loose end track to create the portal. To create a portal to another layer, you need to switch layers after clicking "add portal", then click the other loose end.
+
 ## Creating blocks
 Blocks are essential for train automation in brickrail. Only in a block, a train is able to stop or switch directions. While in a block, a train does not block track between blocks, which enables other trains to navigate these sections. Generally, for flexible operations you want to have as many blocks as you can fit your layout.
 
@@ -25,3 +33,12 @@ There are two checkboxes in the block inspector, "can_stop" and "can_flip".
 Disabling "can_stop" will disallow any train to stop in this block from this direction. This can be useful in automated operation when certain blocks represent bottlenecks in your layout. If a train where to stop there, many routes would be blocked for other trains, so to prevent that we can disable "can_stop" on this block, thus only allowing trains to enter if they only pass this block or immediately change the direction after entering. This setting, as any block related setting only applies to this version of the track, so if the train enters from another direction, it will be allowed to stop if "can_stop" is still checked on the other version.
 
 Disabling "can_flip" disallows a train to change direction in this block. This is intended to be used in combination with "can_stop" with blocks that are on a gradient, where it is important that the train never slows down in this block, making climbing gradients easier. Once again, this setting only applies to this direction of the block, so if a train enters from the other direction it may still be allowed to change direction.
+
+## Trains
+
+You can create a virtual train by clicking on a block and clicking "add train" in the inspector to the right. After entering a name for this train, the train will be created. Which version of the block you selected will determine which orientation the new train will have.
+
+You can left-click the train to change its various settings.
+
+The checkbox "can flip" determines whether the train is allowed to change directions when navigating the layout. This can help also when trains don't stop soon enough in blocks, because the sensor is at the back of the train when it is driving "backwards".
+

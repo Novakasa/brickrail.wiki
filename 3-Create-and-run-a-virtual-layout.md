@@ -26,19 +26,32 @@ However, when planning your layout make sure that you can guarantee that all you
 
 To create a block, you first need to select a section of track that will be the basis of your block. To do that, left click and hold on a track segment, then drag the mouse over connected track until you have selected the section you want. Then release the left mouse button. You will notice the "create block" button in the inspector panel to the right of the viewport. Click this button, type in a name and click OK to create the block.
 
-To change the block settings, left click the block. Note that depending on which side of the block you click, you will select a different version of this block. For every block there are two versions for the two different possible directions a train can enter this block. Which block you selected is evident by the "plus" or "minus" symbols rendered on the end of the block.
+### Logical blocks
+Every block consists of two different versions of itself, representing the two different possible direction a train can enter. Which block you selected is evident by the "plus" or "minus" symbols rendered on the end of the block.
 
-There are two checkboxes in the block inspector, "can stop" and "can flip".
+### Block settings
+To change the block settings, left click the block. Note that depending on which side of the block you click, you will select a different logical block.
 
-Disabling "can stop" will disallow any train to stop in this block from this direction. This can be useful in automated operation when certain blocks represent bottlenecks in your layout. If a train where to stop there, many routes would be blocked for other trains, so to prevent that we can disable "can stop" on this block, thus only allowing trains to enter if they only pass this block or immediately change the direction after entering. This setting, as any block related setting only applies to this version of the track, so if the train enters from another direction, it will be allowed to stop if "can stop" is still checked on the other version.
+There are two checkboxes in the logical block inspector, "can stop" and "can flip".
 
-Disabling "can flip" disallows a train to change direction in this block. This is intended to be used in combination with "can_stop" with blocks that are on a gradient, where it is important that the train never slows down in this block, making climbing gradients easier. Once again, this setting only applies to this direction of the block, so if a train enters from the other direction it may still be allowed to change direction.
+Disabling "can stop" will disallow any train to stop in this logical block from this direction. This can be useful in automated operation when certain blocks represent bottlenecks in your layout. If a train were to stop there, many routes would be blocked for other trains, so to prevent that we can disable "can stop" on this block, thus only allowing trains to enter if they pass this block or immediately change the direction after entering. This setting, as any block related setting only applies to this logical block, so if the train enters from the other direction, it may still be allowed to stop.
+
+Disabling "can flip" disallows a train to change direction in this logical block. This is intended to be used in combination with "can_stop" with blocks that are on a gradient, where it is important that the train never slows down in this block, making climbing gradients easier. Once again, this setting only applies to this logical block, so if a train enters from the other direction it may still be allowed to change direction.
 
 ## Trains
 
-You can create a virtual train by clicking on a block and clicking "add train" in the inspector to the right. After entering a name for this train, the train will be created. Which version of the block you selected will determine which orientation the new train will have.
+You can create a virtual train by clicking on a block and clicking "add train" in the inspector to the right. After entering a name for this train, the train will be created. Which logical block you selected will determine which orientation the new train will have.
 
 You can left-click the train to change its various settings.
 
 The checkbox "can flip" determines whether the train is allowed to change directions when navigating the layout. This can help also when trains don't stop soon enough in blocks, because the sensor is at the back of the train when it is driving "backwards".
+
+## Layout sensors
+Layout sensors, while having sensors in the name, actually are not sensors in the classical sense. They represent locations on the track which are reported when a train passes this locations. In real life train operations and model train layouts, these usually are physical sensors that are situated on the track. However in brickrail the physical sensors are mounted on the trains and detect color markers on the track. Since in the future we may support also mounting stationary sensors on the track, these locations are called sensors, while in reality they are only colored markers on the track.
+
+Sensors are automatically created in the layout when you create a block. The two white circles at each end of the block represent these sensors. Depending on which direction the train enters from, the first sensor will signal the train that it has "entered" this block, while the second one will signal that the train is "in" the block. If the train plans to stop within this block, it will slow down after the "entered" sensor and will stop after the "in" sensor.
+
+If a train runs backwards, its sensor is positioned at the back of the train relative to its heading. This means that already the first sensor of a block will signal that the train is "in". This means that a "enter" sensor was never triggered, and the train never slowed down before it is supposed to stop. This still works well enough in a lot of cases, but if that is a problem for you, you may want to use a "prior sensor". A prior sensor is a sensor that is positioned before a block, to make a early "enter" signal possible when a train is diving backwards. When a train is driving forwards, it will simply ignore this "prior sensor".
+
+To create a prior sensor, click on a logical block and click the "add prior sensor" button in the inspector. Then click on a track segment, which will create the prior sensor. This will associate this sensor only with this logical block, so if you want to add a prior sensor when entering from the other direction, make sure to click the other logical block and add a prior sensor there as well.
 

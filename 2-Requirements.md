@@ -7,6 +7,7 @@ This page describes what components you will need to automate your LEGO train la
 
 # Supported LEGO devices
 
+## Pybricks firmware
 Brickrail uses only official LEGO hubs and motors for layout operation and communication. This is great because most users that want to automate their LEGO Trains might already have a lot of these devices. The only caveat is that for operation with brickrail, the LEGO hubs need the pybricks firmware. Pybricks is a open source project that enables your LEGO hubs to run complicated and efficient micropython programs. This enables the layout operation in brickrail as well. pybricks is very easy to install and it is even easier to go back to the official firmware. The way to install this firmware is described in a later section. Visit the pybricks website to see the other possibilities enabled by the firmware.
 
 ## Trains

@@ -1,6 +1,4 @@
-This page describes how to create a layout in brickrail and how to make trains run on them. Connecting physical devices to the virtual layout will be described in a later section.
-
-# Creating a layout
+## Layout Modes
 
 Brickrail has two main layout modes. You can change modes by switching between the center tabs on the top of the viewport.
 - "edit" mode is for editing the layout, adding trains or changing some block settings.

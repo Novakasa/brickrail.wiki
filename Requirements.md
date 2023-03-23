@@ -1,0 +1,1 @@
+This page describes what components you will need to automate your LEGO train layout

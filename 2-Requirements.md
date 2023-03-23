@@ -24,9 +24,15 @@ In summary, per train you need:
 
 The Layout will be automated using "blocks" which are sections of the track marked using colors on the track at each end. The train will only be able to stop in these blocks. To detect them reliably, the colors need to have a high chroma value. This means bright and very saturated colors work best. I recommend regular Blue or Red LEGO 2x8 plates mounted centered on a straight LEGO Track. You will need at least two of them per block.
 
-### Layout Controllers and switch motors
+### Switch motors
 
-If you want to run a more complicated layout than a simple loop, you'll need to incorporate switches. For automation, at least some of these switches need to be motorized. For that, brickrail uses a "Layout controller" hub that can be any pybricks-compatible LEGO Bluetooth hub. Lego Technic "Control+" hubs are recommended because they are price-efficient. You can get them quite cheap at Bricklink.
-Every motorized switch is operated using one LEGO Motor.
+If you want to run a more complicated layout than a simple loop, you'll need to incorporate switches. For automation, at least some of these switches need to be motorized. Any pybricks-compatible LEGO motor will do.
 
-How many layout hubs you will need depends on how many switches need to be automated and the distance between them. If the switches are far apart you will need either a 3rd party extension cable or you need to operate two layout controller hubs for the two switches.
+You'll also need a mechanism that switches your switch using a ~0.3 second long pulse of the motor in one direction, and switches the other way with a pulse in the other direction. The pulse can be configured in the layout_controller micropython file.
+
+It is also theoretically possible to modify the behavior so the switch is operated with certain motor angle if a motor with angle sensor is used, but that is not officially implemented yet.
+
+### Layout controllers
+To operate all switch motors as well as other future stationary devices like rail crossings and signals, brickrail uses a stationary "Layout controller" hub that can be any pybricks-compatible LEGO Bluetooth hub. Lego Technic "Control+" hubs are recommended because they are price-efficient and have 4 ports. You can get them quite cheaply on Bricklink.
+
+How many layout hubs you will need depends on how many switches/stationary devices need to be automated and the distance between them. If the switches are far apart you will need either a 3rd party extension cable or you need to operate two layout controller hubs for the two switches.

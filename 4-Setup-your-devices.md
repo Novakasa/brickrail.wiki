@@ -1,1 +1,17 @@
 This page will describe how to install the correct firmware on your LEGO Hubs and how to use motors and sensors with the hubs.
+
+# Prepare your hubs
+
+All Bluetooth hubs need to run Pybricks firmware to use them with brickrail. Only with this firmware, the hubs can run the programs necessary for communication with the PC and operating the layout.
+
+Since reliable communication and train behavior is rather complex, these programs are quite large relative to the resources these hubs have. Due to that reason, the part of the programs common to all hubs, which is necessary for communication is frozen into the firmware. Because of that, the hubs need to run a specific version of the firmware provided with the brickrail release. There is a specific .zip file for each type of LEGO Hub.
+
+To start installing the firmware, you can use [Pybricks Code](https://code.pybricks.com/) web-app. In the left menu, click on "Install pybricks firmware". In the popup, select the type of hub you want to install the firmware on. Then, expand the "advanced" section in the lower part of the popup to reveal the custom firmware field. Drag and drop the custom firmware .zip file specific to this type of hub found in the brickrail release folder, then click next.
+
+Next, you will be asked for a name for the hub. It is quite important that all the hubs you use will need a unique name. These names will also be assigned to the train and layout controller devices in the brickrail GUI.
+
+For example, a naming convention could be <hub-type>-<color>. With this convention, a LEGO City hub could have the name "city-blue". Then put a blue LEGO piece on the hub so you will always know which one it is.
+
+After selecting a name, follow the rest of the steps from the installation wizard. After a few minutes, the firmware should be correctly installed! You can play around using Pybricks Code and its documentation to make sure the installation has worked correctly.
+
+Finally, repeat the installations for all hubs you plan to use on your layout.

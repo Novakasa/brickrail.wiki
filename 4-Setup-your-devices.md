@@ -17,3 +17,14 @@ For example, a naming convention could be `<hub-type>-<color>`. With this conven
 After selecting a name, follow the rest of the steps from the installation wizard. After a few minutes, the firmware should be correctly installed! You can play around using Pybricks Code and its documentation to make sure the installation has worked correctly.
 
 Finally, repeat the installations for all hubs you plan to use on your layout.
+
+# Setup the trains
+
+Brickrail expects the driving motor to be plugged into Port "A" of your hub.
+
+You will also need to attach a Color and Distance sensor. Make sure it is pointed downards and close to the track, and plugged into Port "B".
+
+Here is a example of how you might mount the sensor in a regular LEGO City Train:
+
+# Setup your switches
+

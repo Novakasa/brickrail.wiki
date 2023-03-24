@@ -8,7 +8,7 @@ Since reliable communication and train behavior is rather complex, these program
 
 NOTE: Before installing the firmware, remove all connected devices from the hub! There is a bug in the LEGO bootloader which prevents the firmware to be installed correctly when a motor is plugged into the hub. If something went wrong, remove the batteries for a few seconds and then try the install process again.
 
-To start installing the firmware, you can use [Pybricks Code](https://code.pybricks.com/) web-app. In the left menu, click on "Install pybricks firmware". In the popup, select the type of hub you want to install the firmware on. Then, expand the "advanced" section in the lower part of the popup to reveal the custom firmware field. Drag and drop the custom firmware .zip file specific to this type of hub found in the brickrail release folder, then click next.
+To start installing the firmware, you can use [Pybricks Code](https://code.pybricks.com/) web-app. In the left menu, click on "Install Pybricks firmware". In the popup, select the type of hub you want to install the firmware on. Then, expand the "advanced" section in the lower part of the popup to reveal the custom firmware field. Drag and drop the custom firmware .zip file specific to this type of hub found in the brickrail release folder, then click next.
 
 Next, you will be asked for a name for the hub. It is quite important that all your hubs have a unique name, as it is the only thing identifying the hubs. These names will later be assigned to the train and layout controller devices in the brickrail GUI.
 
@@ -22,7 +22,7 @@ Finally, repeat the installations for all hubs you plan to use on your layout.
 
 Brickrail expects the driving motor to be plugged into Port "A" of your hub.
 
-You will also need to attach a Color and Distance sensor. Make sure it is pointed downards and close to the track, and plugged into Port "B".
+You will also need to attach a Color and Distance sensor. Make sure it is pointed downwards and close to the track, and plugged into Port "B".
 
 Here is a example of how you might mount the sensor in a regular LEGO City Train:
 
@@ -32,3 +32,6 @@ For each of your motorized switches, you'll need one pybricks-compatible motor p
 
 Here is an example of a mechanism that I use together with switches from TrixBrix:
 
+For official LEGO switches, you'll find a lot of examples of how to accomplish this. Just make sure that the mechanism involves a clutch of some kind, because right now, brickrail doesn't support angle-calibrated switch mechanisms yet.
+
+Some inspiration for switch mechanisms can be found [here](https://www.eurobricks.com/forum/index.php?/forums/topic/175260-remote-controlmotorised-switch-tracks-points/).

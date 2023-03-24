@@ -32,7 +32,7 @@ However, when planning your layout make sure that you can guarantee that all you
 
 To create a block, you first need to select a section of track that will be the basis of your block. To do that, left click and hold on a track segment, then drag the mouse over connected track until you have selected the section you want. Then release the left mouse button. You will notice the "create block" button in the inspector panel to the right of the viewport. Click this button, type in a name and click OK to create the block.
 
-![image](https://user-images.githubusercontent.com/59559612/227608666-753b58f4-62e9-4596-ba0d-069cd4ada455.png)
+[Video.webm](https://user-images.githubusercontent.com/59559612/227611188-9b7cd6bd-f3bc-465a-83ca-88c998e1bed5.webm)
 
 ### Logical blocks
 Every block consists of two different versions of itself, representing the two different possible direction a train can enter. Which block you selected is evident by the "plus" or "minus" symbols rendered on the end of the block.

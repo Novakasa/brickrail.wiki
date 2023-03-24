@@ -6,8 +6,12 @@ Brickrail has two main layout modes. You can change modes by switching between t
 
 To create your layout, make sure that you are in "edit" mode.
 
+![image](https://user-images.githubusercontent.com/59559612/227607534-7758f3ed-4c28-4851-af9b-07e8197309e4.png)
+
 ## Drawing track
 You first start to create your layout by creating some track. In "edit" mode, right click and hold, then dragging the mouse over some cells will draw connected track. What tracks are drawn depends on which cells you move your mouse over. If you right click and hold over existing track, you will connect your new track to this track, which automatically creates switches.
+
+![image](https://user-images.githubusercontent.com/59559612/227607919-20587cad-0ce1-43ca-afec-295b9e93a1c4.png)
 
 You can also cross existing track using new tracks. Note that as long as one train reserves its track running over this crossing, no other trains will be able to run through the crossing. If you have bridges or tunnels in your layout, you may want to use different layers.
 
@@ -15,7 +19,11 @@ You can also cross existing track using new tracks. Note that as long as one tra
 
 At the lower right panel, you can add a new layer to your layout. This feature is intended to be used with multi-layered layouts. This can also help with modeling bridges or tunnels in the layout.
 
-To connect track between layers, you will need to create a "portal". A portal can connect any two loose track ends with each other. To create a portal, left click on a loose track-end you want to connect, then click the "add portal" button in the inspector panel to the right. Then, click on another loose end track to create the portal. To create a portal to another layer, you need to switch layers after clicking "add portal", then click the other loose end.
+![image](https://user-images.githubusercontent.com/59559612/227608034-151ee80c-1a00-4b16-ad5a-5b3af0f38b88.png)
+
+To connect track between layers, you will need to create a "portal". A portal can connect any two loose track ends with each other. To create a portal, left click on a loose track-end you want to connect, then click the "add portal to..." button in the inspector panel to the right. Then, click on another loose end track to create the portal. To create a portal to another layer, you need to switch layers after clicking "add portal to...", then click the other loose end.
+
+![image](https://user-images.githubusercontent.com/59559612/227608192-283303d7-4f55-421d-bdec-c8a89e6d9dd7.png)
 
 ## Creating blocks
 Blocks are essential for train automation in brickrail. Only in a block, a train is able to stop or switch directions. While in a block, a train does not block track between blocks, which enables other trains to navigate these sections. Generally, for flexible operations you want to have as many blocks as you can fit your layout.
@@ -24,8 +32,12 @@ However, when planning your layout make sure that you can guarantee that all you
 
 To create a block, you first need to select a section of track that will be the basis of your block. To do that, left click and hold on a track segment, then drag the mouse over connected track until you have selected the section you want. Then release the left mouse button. You will notice the "create block" button in the inspector panel to the right of the viewport. Click this button, type in a name and click OK to create the block.
 
+![image](https://user-images.githubusercontent.com/59559612/227608666-753b58f4-62e9-4596-ba0d-069cd4ada455.png)
+
 ### Logical blocks
 Every block consists of two different versions of itself, representing the two different possible direction a train can enter. Which block you selected is evident by the "plus" or "minus" symbols rendered on the end of the block.
+
+![image](https://user-images.githubusercontent.com/59559612/227608909-8d6fe76b-5360-43d6-877e-7316a6ac393c.png)
 
 ### Block settings
 To change the block settings, left click the block. Note that depending on which side of the block you click, you will select a different logical block.

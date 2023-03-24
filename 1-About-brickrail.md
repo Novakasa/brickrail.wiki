@@ -14,3 +14,5 @@ Once you want to control your layout, you can install the pybricks firmware on y
 MattzoBricks is a large knowledgebase and collection of software for microcrontrollers to enable automation on a large scale using the model train automation software Rocrail. It is very comprehensive with a large amount of documentation and videos, but you need to source a lot of 3rd party hardware and be willing to tinker with electronics as well as programming/configuring microcontrollers to start automating your layout. Since these tools use WIFI as the main means of communication, it scales better than a BLE-operated layout.
 ### [Brick Automation Project](https://github.com/Cosmik42/BAP)
 On the other side of the spectrum, this project aims to enable some amount of automation using only official LEGO Hardware as well as official LEGO firmware. It does not feature a virtual layout and limits you to simple pre-programmed behavior of your trains and switches. It is not actively maintained anymore.
+
+See also the Brick Automation Project [page on lgauge](https://lgauge.com/article.php?article=trains/gallery/articles/bap).

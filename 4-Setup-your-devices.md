@@ -28,7 +28,7 @@ Here is a example of how you might mount the sensor in a regular LEGO City Train
 
 # Setup your switches
 
-For each of your motorized switches, you'll need one pybricks-compatible motor plugged into one port of a stationary hub. Currently, brickrail applies one 0.3 second long pulse to switch the switch. It applies a pulse in the other direction to switch to the other position.
+For each of your motorized switches, you'll need one pybricks-compatible motor plugged into one port of a stationary hub. Currently, brickrail applies one 0.6 second long pulse to switch the switch. It applies a pulse in the other direction to switch to the other position.
 
 Here is an example of a mechanism that I use together with switches from TrixBrix:
 

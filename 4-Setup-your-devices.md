@@ -6,6 +6,8 @@ All Bluetooth hubs need to run Pybricks firmware to use them with brickrail. Onl
 
 Since reliable communication and train behavior is rather complex, these programs are quite large relative to the resources these hubs have. Due to that reason, the part of the programs common to all hubs, which is necessary for communication is frozen into the firmware. Because of that, the hubs need to run a specific version of the firmware provided with the brickrail release. There is a specific .zip file for each type of LEGO Hub.
 
+NOTE: Before installing the firmware, remove all connected devices from the hub! There is a bug in the LEGO bootloader which prevents the firmware to be installed correctly when a motor is plugged into the hub. If something went wrong, remove the batteries for a few seconds and then try the install process again.
+
 To start installing the firmware, you can use [Pybricks Code](https://code.pybricks.com/) web-app. In the left menu, click on "Install pybricks firmware". In the popup, select the type of hub you want to install the firmware on. Then, expand the "advanced" section in the lower part of the popup to reveal the custom firmware field. Drag and drop the custom firmware .zip file specific to this type of hub found in the brickrail release folder, then click next.
 
 Next, you will be asked for a name for the hub. It is quite important that all your hubs have a unique name, as it is the only thing identifying the hubs. These names will later be assigned to the train and layout controller devices in the brickrail GUI.

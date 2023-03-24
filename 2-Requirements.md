@@ -28,7 +28,7 @@ The Layout will be automated using "blocks" which are sections of the track mark
 
 If you want to run a more complicated layout than a simple loop, you'll need to incorporate switches. For automation, at least some of these switches need to be motorized. Any pybricks-compatible LEGO motor will do.
 
-You'll also need a mechanism that switches your switch using a ~0.3 second long pulse of the motor in one direction, and switches the other way with a pulse in the other direction. The pulse can be configured in the layout_controller micropython file.
+You'll also need a mechanism that switches your switch using a ~0.6 second long pulse of the motor in one direction, and switches the other way with a pulse in the other direction. The pulse can be configured in the layout_controller micropython file.
 
 It is also theoretically possible to modify the behavior so the switch is operated with certain motor angle if a motor with angle sensor is used, but that is not officially implemented yet.
 

@@ -8,15 +8,15 @@ This page describes what components you will need to automate your LEGO train la
 # Supported LEGO devices
 
 ## Pybricks firmware
-Brickrail uses only official LEGO hubs and motors for layout operation and communication. This is great because most users that want to automate their LEGO Trains might already have a lot of these devices. The only caveat is that for operation with brickrail, the LEGO hubs need the pybricks firmware. Pybricks is a open source project that enables your LEGO hubs to run complicated and efficient micropython programs. This enables the layout operation in brickrail as well. pybricks is very easy to install and it is even easier to go back to the official firmware. The way to install this firmware is described in a later section. Visit the pybricks website to see the other possibilities enabled by the firmware.
+Brickrail uses only official LEGO hubs and motors for layout operation and communication. This is great because most users that want to automate their LEGO Trains might already have a lot of these devices. The only caveat is that for operation with brickrail, the LEGO hubs need the Pybricks firmware. Pybricks is a open source project that enables your LEGO hubs to run complicated and efficient micropython programs. This enables the layout operation in brickrail as well. Pybricks firmware is very easy to install and it is even easier to go back to the official firmware. The way to install this firmware is described in a later section. Visit the [Pybricks](https://pybricks.com/) website to see the other possibilities enabled by the firmware.
 
 ## Trains
-To automate LEGO trains, you have to have at least one Train running a LEGO PoweredUp City Hub and a PoweredUp compatible LEGO Motor. The train also needs a Lego Color & Distance Sensor pointed down at the track. Most current LEGO City Train sets come with the hub and a motor, but the sensor needs to be sourced separately. You can get one at the LEGO Shop or at bricklink.
+To automate LEGO trains, you have to have at least one Train running a Pybricks-compatible LEGO Hub, a compatible LEGO Motor and one Lego Color & Distance Sensor (88007) pointed down at the track. Most current LEGO City Train sets come with one hub and a train motor, but the sensor needs to be sourced separately. You can get one at the [LEGO Shop](https://www.lego.com/en-de/product/color-distance-sensor-88007) or at [bricklink](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88007-1).
 
 In summary, per train you need:
-- 1 Lego bluetooth hub compatible with pybricks (Lego City PoweredUp hub recommended)
-- 1 PoweredUp Motor capable of running the train (Lego PoweredUp Train Motor recommended)
-- 1 Boost Color & Distance Sensor
+- 1 Lego bluetooth hub compatible with pybricks (Lego PoweredUp City hub (88009) recommended)
+- 1 PoweredUp Motor capable of running the train (Lego PoweredUp Train Motor (88011) recommended)
+- 1 Boost Color & Distance Sensor (88007)
 
 ## Layout
 
@@ -33,6 +33,6 @@ You'll also need a mechanism that switches your switch using a ~0.3 second long 
 It is also theoretically possible to modify the behavior so the switch is operated with certain motor angle if a motor with angle sensor is used, but that is not officially implemented yet.
 
 ### Layout controllers
-To operate all switch motors as well as other future stationary devices like rail crossings and signals, brickrail uses a stationary "Layout controller" hub that can be any pybricks-compatible LEGO Bluetooth hub. Lego Technic "Control+" hubs are recommended because they are price-efficient and have 4 ports. You can get them quite cheaply on Bricklink.
+To operate all switch motors as well as other future stationary devices like rail crossings and signals, brickrail uses a stationary "Layout controller" hub that can be any pybricks-compatible LEGO Bluetooth hub. Lego Technic "Control+" hubs (88012) are recommended because they are price-efficient and have 4 ports. You can get them quite cheaply on [Bricklink](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88012-1#T=S&O={%22iconly%22:0}).
 
 How many layout hubs you will need depends on how many switches/stationary devices need to be automated and the distance between them. If the switches are far apart you will need either a 3rd party extension cable or you need to operate two layout controller hubs for the two switches.

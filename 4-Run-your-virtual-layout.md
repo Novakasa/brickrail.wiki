@@ -20,4 +20,6 @@ Track sections marked in green, as seen when a train executes one route leg, loc
 
 # Automatic routes
 
-If you want to automate your trains fully, activate the "random targets" checkbox on the top of the viewport. This will now tell each train to randomly select a target. Once a train reaches its target, it will select a new random target after a short time. In the future, automatic route scheduling will be expanded by schedules or the ability to enable/disable random targets for specific trains.
+If you want to automate your trains fully, activate the "random targets" checkbox on the top of the viewport. This will now tell each train to randomly select a target. Once a train reaches its target, it will select a new random target after a short time.
+
+In the future, automatic route scheduling will be expanded by schedules or the ability to enable/disable random targets for specific trains.

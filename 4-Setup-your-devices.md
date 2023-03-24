@@ -26,6 +26,8 @@ You will also need to attach a Color and Distance sensor. Make sure it is pointe
 
 Here is a example of how you might mount the sensor in a regular LEGO City Train:
 
+![image](https://user-images.githubusercontent.com/59559612/227606495-62ac115d-656b-48de-b166-ae42acb813e7.png)
+
 # Setup your switches
 
 For each of your motorized switches, you'll need one pybricks-compatible motor plugged into one port of a stationary hub. Currently, brickrail applies one 0.6 second long pulse to switch the switch. It applies a pulse in the other direction to switch to the other position.

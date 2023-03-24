@@ -26,7 +26,7 @@ You will also need to attach a Color and Distance sensor. Make sure it is pointe
 
 Here is a example of how you might mount the sensor in a regular LEGO City Train:
 
-![image](https://user-images.githubusercontent.com/59559612/227606495-62ac115d-656b-48de-b166-ae42acb813e7.png)
+![image](https://user-images.githubusercontent.com/59559612/227607067-b22b80d5-01f4-4dfd-8022-d7cae37110d0.png)
 
 # Setup your switches
 

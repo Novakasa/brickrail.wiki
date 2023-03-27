@@ -28,6 +28,8 @@ Here is a example of how you might mount the sensor in a regular LEGO City Train
 
 ![image](https://user-images.githubusercontent.com/59559612/227607067-b22b80d5-01f4-4dfd-8022-d7cae37110d0.png)
 
+This works flawlessly with the Passenger trains 60197, 60051. On the cargo train 60198, you'll need to reposition the PoweredUp hub into one of the cabs. Then the button can be operated by opening the of the cab roofs
+
 # Setup your switches
 
 For each of your motorized switches, you'll need one pybricks-compatible motor plugged into one port of a stationary hub. Currently, brickrail applies one 0.6 second long pulse to switch the switch. It applies a pulse in the other direction to switch to the other position.

@@ -1,1 +1,0 @@
-This page collects some ideas and inspiration for how to build your trains and switch mechanisms so they work reliably for automation with brickrail.

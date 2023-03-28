@@ -45,7 +45,7 @@ To start a train, operate them just as you learned in the previous sections. Rig
 
 If things aren't working as expected, these can be some common sources of errors:
 
-- Trains need to have a pybricks-compatible Motor plugged into Port *A*, and a Color & Distance Sensor plugged into Port *B*. Currently, there is no good error message appearing if that isn't the case, and the hub program will just crash.
+- Trains need to have a pybricks-compatible Motor plugged into **Port A**, and a Color & Distance Sensor plugged into **Port B**. Currently, there is no good error message that appears if that isn't the case, and the hub program will just crash.
 
 - Each hub needs a unique name set in the pybricks firmware install process.
 

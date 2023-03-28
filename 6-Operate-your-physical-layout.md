@@ -40,3 +40,21 @@ Now we are ready to operate the layout. Go to the "run" layout mode. In the top 
 Right click on a switch to switch it. If that switch is connected to one of your physical switch motors, this switch should now operate physically as well. If not, disable "control devices" and double check your controller and port settings in "edit" mode.
 
 To start a train, operate them just as you learned in the previous sections. Right click and hold a train, hover over a logical block and release to make the train go to this logical block. Turn on "random" targets to operate the layout fully autonomously.
+
+## Troubleshooting
+
+If things aren't working as expected, these can be some common sources of errors:
+
+- Trains need to have a pybricks-compatible Motor plugged into Port *A*, and a Color & Distance Sensor plugged into Port *B*. Currently, there is no good error message appearing if that isn't the case, and the hub program will just crash.
+
+- Each hub needs a unique name set in the pybricks firmware install process.
+
+- Each hub needs the special firmware provided with brickrail, not the default pybricks firmware. Make sure you selected the special firmware in the install dialog in pybricks code. Check the previous section again for detailed instructions.
+
+- All virtual devices in brickrail need to be correctly associated, make sure each switch motor has the correct controller hub and Port assigned, and all trains have a different train hub assigned.
+
+- Currently there is no way to change default motor directions, so brickrail assumes the motor direction. If your train drives backwards when it is supposed to drive forwards, this means brickrail has the wrong assumption. Similarly, if your switches seem to always switch to the opposite position, the switching mechanism is built with misaligned motor direction assumption. In the future, you will be able to configure this but for now, make sure your models are built with this assumtion in mind, or head to the source code micropython programs "smart_train.py" and "layout_controller.py" to try to change it.
+
+- Make sure the color of your physical layout markers is consistent with the sensors set in the brickrail layout. Also avoid using any high-chroma colors in the rest of your layout. Low-saturation colors like dark bluish gray, black and white should be fine.
+
+- Make sure the Color Sensor is mounted correctly, it should be within 1cm of the color markers on the tracks, pointing straight down.

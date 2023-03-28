@@ -41,7 +41,7 @@ Right click on a switch to switch it. If that switch is connected to one of your
 
 To start a train, operate them just as you learned in the previous sections. Right click and hold a train, hover over a logical block and release to make the train go to this logical block. Turn on "random" targets to operate the layout fully autonomously.
 
-## Troubleshooting
+# Troubleshooting
 
 If things aren't working as expected, these can be some common sources of errors:
 

@@ -53,7 +53,7 @@ If things aren't working as expected, these can be some common sources of errors
 
 - All virtual devices in brickrail need to be correctly associated, make sure each switch motor has the correct controller hub and Port assigned, and all trains have a different train hub assigned.
 
-- Currently there is no way to change default motor directions, so brickrail assumes the motor direction. If your train drives backwards when it is supposed to drive forwards, this means brickrail has the wrong assumption. Similarly, if your switches seem to always switch to the opposite position, the switching mechanism is built with misaligned motor direction assumption. In the future, you will be able to configure this but for now, make sure your models are built with this assumtion in mind, or head to the source code micropython programs "smart_train.py" and "layout_controller.py" to try to change it.
+- Currently there is no way to change default motor directions for trains, so brickrail assumes the motor direction. If your train drives backwards when it is supposed to drive forwards, this means brickrail has the wrong assumption. If your switches seem to always switch to the opposite position, you can set the "inverted" flag in the switch inspector.
 
 - Make sure the color of your physical layout markers is consistent with the sensors set in the brickrail layout. Also avoid using any high-chroma colors in the rest of your layout. Low-saturation colors like dark bluish gray, black and white should be fine.
 

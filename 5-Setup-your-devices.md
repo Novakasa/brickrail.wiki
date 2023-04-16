@@ -41,3 +41,10 @@ Here is an example of a mechanism that I use together with switches from TrixBri
 For official LEGO switches, you'll find a lot of examples of how to accomplish this. Just make sure that the mechanism involves a clutch of some kind, because right now, brickrail doesn't support angle-calibrated switch mechanisms yet.
 
 Some inspiration for switch mechanisms can be found [here](https://www.eurobricks.com/forum/index.php?/forums/topic/175260-remote-controlmotorised-switch-tracks-points/).
+
+Example mechanism of a LEGO Technic-based setup for [Trixbrix](https://trixbrix.eu/)-switches:
+![image](https://user-images.githubusercontent.com/59559612/232292984-67c0052a-1b42-4c33-9130-361213aa71aa.png)
+![PXL_20230401_170026895](https://user-images.githubusercontent.com/59559612/232293101-a4d6f581-7cd8-4d1c-89b5-2d147490a382.jpg)
+
+Instructions
+[technic-switch-motorized.pdf](https://github.com/Novakasa/brickrail/files/11241875/technic-switch-motorized.pdf)

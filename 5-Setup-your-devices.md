@@ -38,9 +38,7 @@ For each of your motorized switches, you'll need one pybricks-compatible motor p
 
 Here is an example of a mechanism that I use together with switches from TrixBrix:
 
-For official LEGO switches, you'll find a lot 
-
-of examples of how to accomplish this. Just make sure that the mechanism involves a clutch of some kind, because right now, brickrail doesn't support angle-calibrated switch mechanisms yet.
+For official LEGO switches, you'll find a lot of examples of how to accomplish this. Just make sure that the mechanism involves a clutch of some kind, because right now, brickrail doesn't support angle-calibrated switch mechanisms yet.
 
 Some inspiration for switch mechanisms can be found [here](https://www.eurobricks.com/forum/index.php?/forums/topic/175260-remote-controlmotorised-switch-tracks-points/).
 

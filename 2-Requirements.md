@@ -24,6 +24,10 @@ In summary, per train you need:
 
 The Layout will be automated using "blocks" which are sections of the track marked using colors on the track at each end. The train will only be able to stop in these blocks. To detect them reliably, the colors need to have a high chroma value. This means bright and very saturated colors work best. I recommend regular Blue or Red LEGO 2x8 plates mounted centered on a straight LEGO Track. You will need at least two of them per block.
 
+![image](https://user-images.githubusercontent.com/59559612/232292224-205ac344-00ab-490e-82cb-6542c6090428.png)
+![image](https://user-images.githubusercontent.com/59559612/232292349-ed56e644-4f09-47c4-849a-4333d12f396a.png)
+
+
 ### Switch motors
 
 If you want to run a more complicated layout than a simple loop, you'll need to incorporate switches. For automation, at least some of these switches need to be motorized. Any pybricks-compatible LEGO motor will do.

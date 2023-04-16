@@ -1,5 +1,7 @@
 This page describes how to setup and run your LEGO devices with a virtual layout that you have created before.
 
+There is a video tutorial available [here](https://www.youtube.com/watch?v=RM7PIAkWQQ4) that covers these steps on a minimal layout.
+
 # Add your hubs
 
 With your virtual layout open in brickrail, you'll notice in the right panel the tabs "trains" and "controllers".

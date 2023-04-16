@@ -10,6 +10,8 @@ NOTE: Before installing the firmware, remove all connected devices from the hub!
 
 To start installing the firmware, you can use [Pybricks Code](https://code.pybricks.com/) web-app. In the left menu, click on "Install Pybricks firmware". In the popup, select the type of hub you want to install the firmware on. Then, expand the "advanced" section in the lower part of the popup to reveal the custom firmware field. Drag and drop the custom firmware .zip file specific to this type of hub found in the brickrail release folder, then click next.
 
+![image](https://user-images.githubusercontent.com/59559612/232290855-3998e0ae-3ec6-47b6-816d-954d6e2ded41.png)
+
 Next, you will be asked for a name for the hub. It is quite important that all your hubs have a unique name, as it is the only thing identifying the hubs. These names will later be assigned to the train and layout controller devices in the brickrail GUI.
 
 For example, a naming convention could be `<hub-type>-<color>`. With this convention, a LEGO City hub could have the name "city-blue". Then put a blue LEGO piece on the hub so you will always know which one it is.

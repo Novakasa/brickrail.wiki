@@ -1,4 +1,4 @@
-# What's brickrail?
+## What's brickrail?
 
 The brickrail project enables you to automate your LEGO Train layout. It aims to be as easy to setup as possible while allowing a lot of complexity in your train layout. Except for a BLE-capable PC you don't need any non-LEGO hardware to automate your trains!
 
@@ -16,3 +16,15 @@ MattzoBricks is a large knowledgebase and collection of software for microcrontr
 On the other side of the spectrum, this project aims to enable some amount of automation using only official LEGO Hardware as well as official LEGO firmware. It does not feature a virtual layout and limits you to simple pre-programmed behavior of your trains and switches. It is not actively maintained anymore.
 
 See also the Brick Automation Project [page on lgauge](https://lgauge.com/article.php?article=trains/gallery/articles/bap).
+
+## How to install Brickrail
+
+- Head to the releases page on the brickrail Github repository: https://github.com/Novakasa/brickrail/releases
+- Download the .zip archive matching your platform (not the source code)
+- Unzip the archive to your favorite directory
+- Execute the Brickrail binary (Brickrail.exe on Windows, Brickrail.x86_64 on Linux)
+- That's it!
+
+On Linux, you might need to enable execution permission for the executable to be able to run it.
+
+

@@ -17,14 +17,3 @@ On the other side of the spectrum, this project aims to enable some amount of au
 
 See also the Brick Automation Project [page on lgauge](https://lgauge.com/article.php?article=trains/gallery/articles/bap).
 
-## How to install Brickrail
-
-- Head to the releases page on the brickrail Github repository: https://github.com/Novakasa/brickrail/releases
-- Download the .zip archive matching your platform (not the source code)
-- Unzip the archive to your favorite directory
-- Execute the Brickrail binary (Brickrail.exe on Windows, Brickrail.x86_64 on Linux)
-- That's it!
-
-On Linux, you might need to enable execution permission for the executable to be able to run it.
-
-

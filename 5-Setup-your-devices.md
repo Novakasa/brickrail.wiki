@@ -54,4 +54,4 @@ To mark off your block, you have to place one color marker at each end.
 
 If you plan to use prior sensors for trains that arrive backwards, add them before the blocks, consistent as with your virtual layout (prior sensors are explained in a previous section)
 
-Each marker should have a color consistent with what you set in your virtual layout. If you set the color "None" the actual color doesn't matter, as long as the marker has a bright _and_ saturated color (= high chroma value). Colors that work well are e.g. LEGO red and green. Colors to avoid using as markers are black, white, gray and overall dark _or_ desaturated colors.
+Each marker should have a color consistent with what you set in your virtual layout. If you set the color "None" the actual color doesn't matter, as long as the marker has a bright _and_ saturated color (= high chroma value). Colors that work well are e.g. LEGO red and blue. Colors to avoid using as markers are black, white, gray and overall dark _or_ desaturated colors.

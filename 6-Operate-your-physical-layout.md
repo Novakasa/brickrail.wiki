@@ -35,6 +35,21 @@ Switch motors are assigned to specific ports of a given layout controller hub. T
 ## Save the layout
 Once all devices are assigned, you can save the layout to remember the specific hubs you connected with the layout.
 
+# Position the trains
+
+Before operating the layout, you will need to make sure that each train position is consistent with the virtual layout. You can right click + drag each train in edit mode to a new logical block to teleport it to a new position.
+
+When a train occupies a logical block, it is important that the orientation and the specific position of the Color sensor relative to the block markers is correct. Take e.g. the following brickrail train position:
+![image](https://user-images.githubusercontent.com/59559612/233785743-9c35d637-b9bb-49a5-a62b-8813818d7952.png)
+
+This train is oriented facing to the _right_. You can see the virtual trains orientation by the position of the black circle (not necessarily the arrow position). The black circle represents the location of the train sensor, which is always supposed to be in the _front_ of the train.
+
+For this logical block, the "in" marker is the _right_ marker. A sensor occupying this logical block, the sensor should be _in front_ of the "in" marker.
+
+This means that in your physical layout, the correct orientation of the train is looking to the _right_ where the sensor of the train is at the right end of the train.
+The correct position of the train is such that the train sensor is located _to the right_ of the "in" marker. The sensor should _not_ be on top of the marker, but _next to it_ on the _right_.
+
+
 # Operate the layout
 
 Now we are ready to operate the layout. Go to the "run" layout mode. In the top panel above the viewport, find the "control devices" switch and turn it on. If you have hubs in the project, brickrail will now try to connect to all of them and start the correct programs on each hub. After a few seconds, the "control devices" switch should be on, and you can start to control your devices. All your hubs should now show a "breathing" blue hub light (Not blinking, not turned off).
@@ -60,3 +75,7 @@ If things aren't working as expected, these can be some common sources of errors
 - Make sure the color of your physical layout markers is consistent with the sensors set in the brickrail layout. Also avoid using any high-chroma colors in the rest of your layout. Low-saturation colors like dark bluish gray, black and white should be fine.
 
 - Make sure the Color Sensor is mounted correctly, it should be within 1cm of the color markers on the tracks, pointing straight down.
+
+- Make sure that the initial train positions are correct and consistent with the above instructions before starting any train.
+
+- Do not change any switch positions by hand while the layout is operated. This makes brickrail's understanding of the switch positions inconsistent with the actual switch positions.

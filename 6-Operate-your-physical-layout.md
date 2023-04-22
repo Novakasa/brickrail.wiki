@@ -35,7 +35,7 @@ Switch motors are assigned to specific ports of a given layout controller hub. T
 ## Save the layout
 Once all devices are assigned, you can save the layout to remember the specific hubs you connected with the layout.
 
-# Position the trains
+# Validate train positions
 
 Before operating the layout, you will need to make sure that each train position is consistent with the virtual layout. You can right click + drag each train in edit mode to a new logical block to teleport it to a new position.
 

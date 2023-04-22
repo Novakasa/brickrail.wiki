@@ -50,7 +50,7 @@ The correct train position is this:
 
 This train is oriented facing to the _right_. You can see the virtual trains orientation by the position of the black circle (not necessarily the arrow position). The black circle represents the location of the train sensor, which is always supposed to be in the _front_ of the train.
 
-For this logical block, the "in" marker is the _right_ marker. A sensor occupying this logical block, the sensor should be _in front_ of the "in" marker.
+For this logical block, the "in" marker is the _right_ marker. For a train occupying this logical block, the sensor should be _in front_ of the "in" marker.
 
 This means that in your physical layout, the correct orientation of the train is looking to the _right_ where the sensor of the train is at the right end of the train.
 The correct position of the train is such that the train sensor is located _to the right_ of the "in" marker. The sensor should _not_ be on top of the marker, but _next to it_ on the _right_.

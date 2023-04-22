@@ -45,3 +45,13 @@ Some inspiration for switch mechanisms can be found [here](https://www.eurobrick
 Example mechanism of a LEGO Technic-based setup for [Trixbrix](https://trixbrix.eu/)-switches ([Instructions.pdf](https://github.com/Novakasa/brickrail/files/11241947/technic-switch-motorized-v2-steps.pdf)):
 ![image](https://user-images.githubusercontent.com/59559612/232292984-67c0052a-1b42-4c33-9130-361213aa71aa.png)
 ![PXL_20230401_170026895](https://user-images.githubusercontent.com/59559612/232293101-a4d6f581-7cd8-4d1c-89b5-2d147490a382.jpg)
+
+# Setup your block markers
+
+As described in previous sections, blocks are essential concepts for train automation in brickrail. Each block reresents a section of your layout that can contain all your train _fully_ (no train should be larger than your smallest block), and most blocks represent location where your train is able to stop.
+
+To mark off your block, you have to place one color marker at each end.
+
+If you plan to use prior sensors for trains that arrive backwards, add them before the blocks, consistent as with your virtual layout (prior sensors are explained in a previous section)
+
+Each marker should have a color consistent with what you set in your virtual layout. If you set the color "None" the actual color doesn't matter, as long as the marker has a bright _and_ saturated color (= high chroma value). Colors that work well are e.g. LEGO red and green. Colors to avoid using as markers are black, white, gray and overall dark _or_ desaturated colors.

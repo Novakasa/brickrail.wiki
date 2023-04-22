@@ -40,7 +40,13 @@ Once all devices are assigned, you can save the layout to remember the specific 
 Before operating the layout, you will need to make sure that each train position is consistent with the virtual layout. You can right click + drag each train in edit mode to a new logical block to teleport it to a new position.
 
 When a train occupies a logical block, it is important that the orientation and the specific position of the Color sensor relative to the block markers is correct. Take e.g. the following brickrail train position:
-![image](https://user-images.githubusercontent.com/59559612/233785743-9c35d637-b9bb-49a5-a62b-8813818d7952.png)
+
+![image](https://user-images.githubusercontent.com/59559612/233787535-fd1eccd0-f730-4d85-8683-2da8f936d7ae.png)
+
+The correct train position is this:
+
+![image](https://user-images.githubusercontent.com/59559612/233787587-6ce5ae56-7249-43ee-b30f-360525eedcd2.png)
+
 
 This train is oriented facing to the _right_. You can see the virtual trains orientation by the position of the black circle (not necessarily the arrow position). The black circle represents the location of the train sensor, which is always supposed to be in the _front_ of the train.
 

@@ -76,7 +76,7 @@ On the same block, this would be the proper location for the "-" logical block:
 
 ![image](https://user-images.githubusercontent.com/59559612/234227162-351e5aac-4089-4a5e-b362-90726915c538.png)
 
-The labels of "+" and "-" might be flipped for your block, what is important that the prior sensor is on the opposite side of the block compared to the logical block label.
+The labels of "+" and "-" might be flipped for your block, it is only important that the prior sensor is on the opposite side of the block compared to the logical block label.
 
 
 ### Sensor speed

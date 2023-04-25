@@ -37,7 +37,17 @@ To create a block, you first need to select a section of track that will be the 
 ### Logical blocks
 Every block consists of two different versions of itself, representing the two different possible direction a train can enter. Which block you selected is evident by the "plus" or "minus" symbols rendered on the end of the block.
 
-![image](https://user-images.githubusercontent.com/59559612/227608909-8d6fe76b-5360-43d6-877e-7316a6ac393c.png)
+These screenshots illustrate how the location of the +/- marker coincides with which train direction this logical block is responsible for:
+
+If the +/- sign is on the left, this logical block applies its settings to all trains that will arrive from the right and leave to the left:
+
+![image](https://user-images.githubusercontent.com/59559612/234288712-c2d59a6d-18c5-4fd4-971c-bd7de03a2b92.png)
+
+Whereas if the +/- label is on the right, this logical block applies its settings to all trains that will arrive from the left and leave to the right:
+
+![image](https://user-images.githubusercontent.com/59559612/234288958-39edd861-75d5-45f5-9ef8-c51bb365de7c.png)
+
+If a train changes directions after arriving in a block, it will switch to the opposite logical block. For the block in the screenshots, if a train arrived from the left, it's current block is the "-" logical block. After the train reverses, it's current block is the "+" logical block.
 
 ### Block settings
 To change the block settings, left click the block. Note that depending on which side of the block you click, you will select a different logical block.

@@ -68,6 +68,17 @@ If a train runs backwards, its sensor is positioned at the back of the train rel
 
 To create a prior sensor, click on a logical block and click the "add prior sensor" button in the inspector. Then click on a track segment, which will create the prior sensor. This will associate this sensor only with this logical block, so if you want to add a prior sensor when entering from the other direction, make sure to click the other logical block and add a prior sensor there as well.
 
+For example, in this screenshot the proper location for the prior sensor for the "+" logical block is shown:
+
+![image](https://user-images.githubusercontent.com/59559612/234227013-b4d064fa-abdd-44a3-a275-7ed0fc726e83.png)
+
+On the same block, this would be the proper location for the "-" logical block:
+
+![image](https://user-images.githubusercontent.com/59559612/234227162-351e5aac-4089-4a5e-b362-90726915c538.png)
+
+The labels of "+" and "-" might be flipped for your block, what is important that the prior sensor is on the opposite side of the block compared to the logical block label.
+
+
 ### Sensor speed
 Sensors also can help you control the speed your train will use after passing this sensor. Clicking a track segment that has a sensor on it will reveal some settings associated with the sensor. Depending on which logical track you selected, these values are also direction-dependent. You can select a different sensor speed depending on which direction the train is passing from. This especially helps with navigating gradients. If you have a marker on a gradient in your layout, make sure that you select the "fast" sensor speed in the direction of going up the gradient, while setting the speed to "slow" in the other direction, which will help the train not derail on curves after going down the gradient.
 

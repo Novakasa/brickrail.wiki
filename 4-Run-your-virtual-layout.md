@@ -12,7 +12,7 @@ When other trains also occupy the layout, there might be a case where going to t
 
 # Setting routes manually
 
-To start running your trains in brickrail, first switch to the "run" edit mode. This will disable editing your layout. Left click still allows you to select individual parts, but you won't be able to change most settings.
+To start running your trains in brickrail, first switch to the "Run trains" layout mode. This will disable editing your layout. Left click still allows you to select individual parts, but you won't be able to change most settings.
 
 To start a train, right click and hold the button on a train, move your mouse over a logical block and release the button. The train will now try to find a route that enters the block from the correct direction, depending on which logical block you released the mouse button on. The full route will be highlighted in brown on the tracks. If the train already is able to start the first route leg, it will highlight this leg in green and start driving.
 

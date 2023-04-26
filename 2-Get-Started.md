@@ -50,3 +50,9 @@ How many layout hubs you will need depends on how many switches/stationary devic
 - That's it!
 
 On Linux, you might need to enable execution permission for the executable to be able to run it.
+
+For example on ubuntu, right click the file `Brickrail.x86_64`, click "Properties", switch to the "Permissions" tab and enable "Allow executing file as a program".
+
+![image](https://user-images.githubusercontent.com/59559612/234597658-0eab0a65-3878-470a-846b-55eef7a1fd50.png)
+
+Alternatively, from a terminal run `chmod +x Brickrail.x86_64`

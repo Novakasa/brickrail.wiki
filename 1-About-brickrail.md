@@ -1,13 +1,15 @@
-## What's brickrail?
+## What's Brickrail?
 
-The brickrail project enables you to automate your LEGO Train layout. It aims to be as easy to setup as possible while allowing a lot of complexity in your train layout. Except for a BLE-capable PC you don't need any non-LEGO hardware to automate your trains!
+The Brickrail project enables you to automate your LEGO Train layout. It aims to be as easy to setup as possible while allowing a lot of complexity in your train layout. Except for a BLE-capable PC you don't need any non-LEGO hardware to automate your trains!
 
-The brickrail project spans a GUI Software running on your PC as well as micropython programs running on your trains and stationary LEGO hubs. This is possible due to the [pybricks](https://pybricks.com/) firmware running on the LEGO hubs, unlocking a lot of processing and communication capabilities of these devices.
+The Brickrail project spans a GUI Software running on your PC as well as micropython programs running on your trains and stationary LEGO hubs. This is possible due to the [pybricks](https://pybricks.com/) firmware running on the LEGO hubs, unlocking a lot of processing and communication capabilities of these devices.
 
-The brickrail GUI is developed in the Godot game engine. The automation principles and track geometry are inspired by the model train automation software Rocrail.
+The Brickrail GUI is developed in the Godot game engine. The automation principles and track geometry are inspired by the model train automation software Rocrail.
 
 The GUI enables you to create and run your layout virtually, so you can test your train operations before even needing a single LEGO train.
-Once you want to control your layout, you can install the pybricks firmware on your hubs and add them to your brickrail project. The GUI runs  a Python server in parallel, which connects to the Hubs via Bluetooth Low Energy. The Server talks to the GUI using websockets.
+Once you want to control your layout, you can install the pybricks firmware on your hubs and add them to your Brickrail project. The GUI runs  a Python server in parallel, which connects to the Hubs via Bluetooth Low Energy. The Server talks to the GUI using websockets.
+
+Currently, Brickrail is in the alpha stage for its first stable release. This means, a lot of aspects are untested and you'll have to expect some bugs not yet fixed. If you still want to give it a shot, help out the project by reporting any issues here on Github. If you're not sure if something is working as expected, open up a thread in [Discussions](https://github.com/Novakasa/brickrail/discussions)!
 
 ## Other LEGO Train automation projects
 ### [MattzoBricks](https://mattzobricks.com/)

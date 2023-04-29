@@ -64,7 +64,9 @@ You can create a virtual train by clicking on a block and clicking "add train" i
 
 You can left-click the train to change its various settings.
 
-The checkbox "can flip" determines whether the train is allowed to change directions when navigating the layout. This can help also when trains don't stop soon enough in blocks, because the sensor is at the back of the train when it is driving "backwards".
+The checkbox "Only forward" determines whether the train is allowed to change directions when navigating the layout. This can help also when trains don't stop soon enough in blocks, because the sensor is at the back of the train when it is driving "backwards".
+
+Note: At the time of writing this, physical layouts were tested mostly with trains that had the "Only forward" setting _turned on_. This means, that leaving "Only forward" off, allowing trains to change directions, is considered an experimental setting and it is quite likely that you might encounter bugs and unintended behavior. This will improve in the future.
 
 ## Layout sensors
 Layout sensors, while having sensors in the name, actually are not sensors in the classical sense. They represent locations on the track which are reported when a train passes this location. In real life train operations and model train layouts, these usually are physical sensors that are situated on the track. However in brickrail the physical sensors are mounted on the trains and detect color markers on the track. Since in the future we may support also mounting stationary sensors on the track, these locations are called sensors, while in reality they are only colored markers on the track.

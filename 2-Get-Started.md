@@ -34,8 +34,6 @@ If you want to run a more complicated layout than a simple loop, you'll need to 
 
 You'll also need a mechanism that switches your switch using a ~0.6 second long pulse of the motor in one direction, and switches the other way with a pulse in the other direction. The pulse can be configured in the layout_controller micropython file.
 
-It is also theoretically possible to modify the behavior so the switch is operated with certain motor angle if a motor with angle sensor is used, but that is not officially implemented yet.
-
 ### Layout controllers
 To operate all switch motors as well as other future stationary devices like rail crossings and signals, brickrail uses a stationary "Layout controller" hub that can be any pybricks-compatible LEGO Bluetooth hub. Lego Technic "Control+" hubs (88012) are recommended because they are price-efficient and have 4 ports. You can get them quite cheaply on [Bricklink](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88012-1#T=S&O={%22iconly%22:0}).
 

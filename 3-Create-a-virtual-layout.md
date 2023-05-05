@@ -64,8 +64,6 @@ You can create a virtual train by clicking on a block and clicking "add train" i
 
 You can left-click the train to change its various settings.
 
-The checkbox "Only forward" determines whether the train is allowed to change directions when navigating the layout. This can help also when trains don't stop soon enough in blocks, because the sensor is at the back of the train when it is driving "backwards".
-
 Note: At the time of writing this, physical layouts were tested mostly with trains that had the "Only forward" setting _turned on_. This means, that leaving "Only forward" off, allowing trains to change directions, is considered an experimental setting and it is quite likely that you might encounter bugs and unintended behavior. This will improve in the future.
 
 ## Layout sensors

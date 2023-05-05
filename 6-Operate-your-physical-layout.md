@@ -58,27 +58,29 @@ The correct position of the train is such that the train sensor is located _to t
 
 # Operate the layout
 
-Note: At the time of writing this, physical layouts were tested mostly with trains that had the "Only forward" setting _turned on_. This means, that leaving "Only forward" off, allowing trains to change directions, is considered an experimental setting and it is quite likely that you might encounter bugs and unintended behavior. This will improve in the future.
-
-Now we are ready to operate the layout. Go to the "run" layout mode. In the top panel above the viewport, find the "control devices" switch and turn it on. If you have hubs in the project, brickrail will now try to connect to all of them and start the correct programs on each hub. After a few seconds, the "control devices" switch should be on, and you can start to control your devices. All your hubs should now show a "breathing" blue hub light (Not blinking, not turned off).
+Now we are ready to operate the layout. Go to the "run" layout mode. In the top panel above the viewport, find the "control devices" selector and select "All". If you have hubs in the project, brickrail will now try to connect to all of them and start the correct programs on each hub. After a few seconds, the "control devices" switch should be on, and you can start to control your devices. All your hubs should now show a "breathing" blue hub light (Not blinking, not turned off).
 
 Right click on a switch to switch it. If that switch is connected to one of your physical switch motors, this switch should now operate physically as well. If not, disable "control devices" and double check your controller and port settings in "edit" mode.
 
 To start a train, operate them just as you learned in the previous sections. Right click and hold a train, hover over a logical block and release to make the train go to this logical block. Turn on "random" targets to operate the layout fully autonomously.
 
+## Manual control
+
+When "control devices" is set to "Switches", only the switches will be controlled by the layout. Trains can then be controlled manually in the left panel. The virtual trains don't control your physical trains in this mode, but you can use right click on the virtual switches to operate your physical switches.
+
 # Troubleshooting
 
 If things aren't working as expected, these can be some common sources of errors:
 
-- Trains need to have a pybricks-compatible Motor plugged into **Port A**, and a Color & Distance Sensor plugged into **Port B**. Currently, there is no good error message that appears if that isn't the case, and the hub program will just crash.
+- Trains need to have a pybricks-compatible Motor plugged into **Port A**, and a Color & Distance Sensor plugged into **Port B**. If you get the error message "missing motor or sensor", you should check whether all devices, are attached properly, as configured in the layout.
 
 - Each hub needs a unique name set in the pybricks firmware install process.
 
-- Each hub needs the special firmware provided with brickrail, not the default pybricks firmware. Make sure you selected the special firmware in the install dialog in pybricks code. Check the previous section again for detailed instructions.
+- Brickrail is mostly tested with the specific version of the firmware provided in the Brickrail releases. If you have any problems with your hubs, try to install the firmware version that comes with Brickrail. Check the previous section again for detailed instructions.
 
 - All virtual devices in brickrail need to be correctly associated, make sure each switch motor has the correct controller hub and Port assigned, and all trains have a different train hub assigned.
 
-- Currently there is no way to change default motor directions for trains, so brickrail assumes the motor direction. If your train drives backwards when it is supposed to drive forwards, this means brickrail has the wrong assumption. If your switches seem to always switch to the opposite position, you can set the "inverted" flag in the switch inspector.
+- If your train drives backwards when it is supposed to drive forwards, this means brickrail has the wrong assumption. You can flip the motor direction in the virtual train settings, if a hub is assigned. If your switches seem to always switch to the opposite position, you can set the "inverted" flag in the switch inspector.
 
 - Make sure the color of your physical layout markers is consistent with the sensors set in the brickrail layout. Also avoid using any high-chroma colors in the rest of your layout. Low-saturation colors like dark bluish gray, black and white should be fine.
 

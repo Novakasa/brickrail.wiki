@@ -8,7 +8,7 @@ Brickrail aims to be compatible with current Pybricks firmware releases. To make
 
 ## Install pybricks firmware
 
-NOTE: Before installing the firmware, remove all connected devices from the hub! There is a bug in the LEGO bootloader which prevents the firmware to be installed correctly when a motor is plugged into the hub. If something went wrong, remove the batteries for a few seconds and then try the install process again.
+**NOTE**: Before installing the firmware, _remove all connected devices from the hub!_ There is a bug in the LEGO bootloader which prevents the firmware to be installed correctly when a motor is plugged into the hub. If something went wrong, remove the batteries for a few seconds and then try the install process again.
 
 To start installing the firmware, you can use [Pybricks Code](https://code.pybricks.com/) web-app. In the left menu, click on "Install Pybricks firmware". In the popup, select the type of hub you want to install the firmware on. Then, expand the "advanced" section in the lower part of the popup to reveal the custom firmware field. Drag and drop the custom firmware .zip file specific to this type of hub found in the brickrail release folder, then click next.
 

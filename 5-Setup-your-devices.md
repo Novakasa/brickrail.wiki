@@ -4,7 +4,7 @@ This page will describe how to install the correct firmware on your LEGO Hubs an
 
 All Bluetooth hubs need to run Pybricks firmware to use them with brickrail. Only with this firmware, the hubs can run the programs necessary for communication with the PC and operating the layout.
 
-Brickrail aims to be compatible with current Pybricks firmware releases. To make results consistent, Brickrail comes with the firmware that is used when developing Brickrail, in order to remove any variability when users have different versions of the Firmware. There is a specific .zip file for each type of LEGO Hub in the `firmware/` folder in the Brickrail releases. (Note: before alpha.3, brickrail _required_ the use of the included firmware, since it contained special code needed).
+Brickrail aims to be compatible with current Pybricks firmware releases. To make results consistent, Brickrail comes with the firmware that is used when developing Brickrail, in order to remove any variability when users have different versions of the Firmware. There is a specific .zip file for each type of LEGO Hub in the `firmware/` folder in the Brickrail releases. It is recommended to install this firmware in order to eliminate any potential compatibility issues.
 
 NOTE: Before installing the firmware, remove all connected devices from the hub! There is a bug in the LEGO bootloader which prevents the firmware to be installed correctly when a motor is plugged into the hub. If something went wrong, remove the batteries for a few seconds and then try the install process again.
 

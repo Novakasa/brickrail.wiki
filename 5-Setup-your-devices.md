@@ -47,7 +47,7 @@ Some inspiration for switch mechanisms can be found [here](https://www.eurobrick
 Edit: Here's an updated much more compact version of the switch mechanism for trixbrix switches:
 [trixbrix-switch-motorized-v6.pdf](https://github.com/Novakasa/brickrail/files/13127743/trixbrix-switch-motorized-v6.pdf)
 
-Example mechanism of a LEGO Technic-based setup for [Trixbrix](https://trixbrix.eu/)-switches ([Instructions.pdf](https://github.com/Novakasa/brickrail/files/11241947/technic-switch-motorized-v2-steps.pdf)):
+Example mechanism of a LEGO Technic-based setup for [Trixbrix](https://trixbrix.eu/)-switches ([Instructions.pdf (outdated, see above)](https://github.com/Novakasa/brickrail/files/11241947/technic-switch-motorized-v2-steps.pdf)):
 ![image](https://user-images.githubusercontent.com/59559612/232292984-67c0052a-1b42-4c33-9130-361213aa71aa.png)
 ![PXL_20230401_170026895](https://user-images.githubusercontent.com/59559612/232293101-a4d6f581-7cd8-4d1c-89b5-2d147490a382.jpg)
 
